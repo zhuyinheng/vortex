@@ -3,3 +3,42 @@
 *.cache
 *.code-workspace
 miscs/apptainer/vortex.sif
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.elf
+*.vxbin
+*.dump
+*.stamp
+*.log
+.depend
+/Makefile
+/config.mk
+
+# Simulator outputs
+sim/simx/simx
+sim/simx/obj/
+sim/rtlsim/verilator.vlt
+sim/opaesim/verilator.vlt
+sim/xrtsim/verilator.vlt
+runtime/obj/
+runtime/xrt/xrt.ini
+
+# Test build outputs
+tests/regression/lenet/trace/
+
+# Generated CI scripts (from *.sh.in templates)
+ci/regression.sh
+ci/toolchain_env.sh
+ci/toolchain_install.sh
+ci/toolchain_prebuilt.sh
+
+# RISC-V vector test scripts (generated)
+tests/riscv/riscv-vector-tests/gen-test.sh
+tests/riscv/riscv-vector-tests/run-test.sh
+
+# Xilinx generated files
+hw/syn/xilinx/sandbox/project.tcl
+tests/regression/lenet/lenet
